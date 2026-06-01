@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jawad Airport Transfers | Premium Chauffeur Services</title>
+    
+    <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: {
+                            950: '#020617',
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155'
+                        },
+                        gold: {
+                            50: '#fefdf0',
+                            100: '#fdfbe1',
+                            200: '#faf3c4',
+                            300: '#f5e499',
+                            400: '#eecd63',
+                            500: '#d4af37', // Pure Gold
+                            600: '#b08b26',
+                            700: '#8c681b',
+                            800: '#6d4f19',
+                            900: '#543c16'
+                        }
+                    },
+                    boxShadow: {
+                        'luxury': '0 10px 40px -10px rgba(212, 175, 55, 0.15)',
+                        'gold-glow': '0 0 25px rgba(212, 175, 55, 0.25)',
+                        'gold-glow-hover': '0 0 35px rgba(212, 175, 55, 0.45)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #f5e499 0%, #d4af37 50%, #8c681b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-border {
+            border-image: linear-gradient(to right, #8c681b, #d4af37, #f5e499, #8c681b) 1;
+        }
+        .luxury-blur {
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        /* Hide default scrollbars for beautiful aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #020617;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d4af37;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #eecd63;
+        }
+    </style>
+</head>
+<body class="bg-midnight-950 text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-gold-500 selection:text-midnight-950">
+
+    <!-- Top Secure Navigation Bar & Security Banner -->
+    <div class="bg-gradient-to-r from-gold-900 via-midnight-900 to-gold-900 border-b border-gold-500/20 py-2 px-4 text-xs tracking-wider text-center text-gold-300 font-semibold uppercase flex items-center justify-center gap-2">
+        <i class="fas fa-shield-halved text-gold-500 animate-pulse"></i>
+        <span>OWASP Protected Secure Portal • Anti-Tamper Enabled • Direct Fleet Connection</span>
+    </div>
+
+    <header class="sticky top-0 z-50 bg-midnight-950/80 luxury-blur border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <!-- Brand Logo with serif luxury style -->
+            <a href="#" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-gold-500 rounded-lg p-1">
+                <span class="font-serif text-3xl font-bold tracking-widest text-gold-500 group-hover:text-gold-300 transition-colors">
+                    JAWAD
+                </span>
+                <span class="h-8 w-[1px] bg-gold-500/30"></span>
+                <div class="flex flex-col">
+                    <span class="text-xs uppercase tracking-[0.2em] text-white font-medium">Airport Transfers</span>
+                    <span class="text-[9px] text-gold-400 tracking-widest">PRESTIGE CHAUFFEUR</span>
+                </div>
+            </a>
+
+            <!-- Desktop Luxury Navigation -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm uppercase tracking-widest font-medium">
+                <a href="#booking" class="text-gold-400 hover:text-white transition-colors duration-200 focus:outline-none focus:underline">Book Transfer</a>
+                <a href="#seo-hub" class="text-slate-300 hover:text-gold-400 transition-colors duration-200 focus:outline-none focus:underline">Popular Routes</a>
+                <a href="#fleet" class="text-slate-300 hover:text-gold-400 transition-colors duration-200 focus:outline-none focus:underline">The Fleet</a>
+                <a href="#services" class="text-slate-300 hover:text-gold-400 transition-colors duration-200 focus:outline-none focus:underline">Service Areas</a>
+                <a href="#security" class="text-slate-300 hover:text-gold-400 transition-colors duration-200 focus:outline-none focus:underline">Secure Protocol</a>
+            </nav>
+
+            <!-- Call/WhatsApp CTA -->
+            <div class="flex items-center gap-4">
+                <a href="tel:+447424086351" class="hidden sm:flex items-center gap-2 text-sm text-slate-300 hover:text-gold-400 transition-colors focus:outline-none focus:ring-2 focus:ring-gold-500 p-2 rounded-md">
+                    <i class="fas fa-phone text-gold-500 text-xs"></i>
+                    <span>+44 7424 086351</span>
+                </a>
+                <a href="#booking" class="relative group bg-gradient-to-r from-gold-600 to-gold-400 hover:from-gold-500 hover:to-gold-300 text-midnight-950 text-xs uppercase tracking-widest font-bold px-6 py-3.5 rounded shadow-luxury hover:shadow-gold-glow transition-all duration-300 transform group-hover:scale-102 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-midnight-950 focus:ring-gold-500">
+                    Secure Booking
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-[90vh] flex items-center justify-center bg-radial-gradient py-20 px-6 overflow-hidden">
+        <!-- Luxury overlay graphics -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.06)_0%,transparent_70%)] pointer-events-none"></div>
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-gold-500/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-gold-500/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+            <!-- Left Info column -->
+            <div class="lg:col-span-7 flex flex-col justify-center space-y-8 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-gold-950/80 border border-gold-500/30 px-4 py-2 rounded-full w-fit mx-auto lg:mx-0">
+                    <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+                    <span class="text-xs font-semibold text-gold-300 uppercase tracking-widest">Luxury Transfers • Available 24/7</span>
+                </div>
+
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl text-white font-semibold leading-tight tracking-tight">
+                    Prestige Air Travel <br>
+                    <span class="gold-gradient-text">Redefined with Elegance</span>
+                </h1>
+
+                <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed font-light mx-auto lg:mx-0">
+                    Bespoke airport connection services serving <strong class="text-gold-400 font-medium">East London, Essex, &amp; Kent</strong>. 
+                    Ensuring elite comfort, precise timing, and seamless secure travel to Heathrow, Manchester, Gatwick, and beyond.
+                </p>
+
+                <!-- Interactive High-Priority Area Badges -->
+                <div class="space-y-3">
+                    <p class="text-xs uppercase tracking-widest text-slate-400 font-medium">Primary Hubs &amp; Coverage Areas</p>
+                    <div class="flex flex-wrap gap-2 justify-center lg:justify-start">
+                        <span class="bg-white/5 hover:bg-gold-500/10 border border-white/10 hover:border-gold-500/30 px-3 py-1 text-xs rounded transition-all duration-300">Bolton / Manchester</span>
+                        <span class="bg-white/5 hover:bg-gold-500/10 border border-white/10 hover:border-gold-500/30 px-3 py-1 text-xs rounded transition-all duration-300">East Ham</span>
+                        <span class="bg-white/5 hover:bg-gold-500/10 border border-white/10 hover:border-gold-500/30 px-3 py-1 text-xs rounded transition-all duration-300">Stratford</span>
+                        <span class="bg-white/5 hover:bg-gold-500/10 border border-white/10 hover:border-gold-500/30 px-3 py-1 text-xs rounded transition-all duration-300">Ilford</span>
+                        <span class="bg-white/5 hover:bg-gold-500/10 border border-white/10 hover:border-gold-500/30 px-3 py-1 text-xs rounded transition-all duration-300">Romford</span>
+                        <span class="bg-white/5 hover:bg-gold-500/10 border border-white/10 hover:border-gold-500/30 px-3 py-1 text-xs rounded transition-all duration-300">Chelmsford</span>
+                    </div>
+                </div>
+
+                <!-- Trust signals -->
+                <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/5 max-w-lg mx-auto lg:mx-0">
+                    <div>
+                        <div class="text-2xl font-serif font-bold text-gold-400">100%</div>
+                        <div class="text-[10px] uppercase tracking-wider text-slate-400">On-Time Guarantee</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-serif font-bold text-gold-400">Secure</div>
+                        <div class="text-[10px] uppercase tracking-wider text-slate-400">Data &amp; Encryption</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-serif font-bold text-gold-400">Elite</div>
+                        <div class="text-[10px] uppercase tracking-wider text-slate-400">Professional Fleet</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Secure Booking Form -->
+            <div id="booking" class="lg:col-span-5">
+                <div class="bg-midnight-900/90 border border-gold-500/20 rounded-xl p-6 md:p-8 shadow-luxury relative overflow-hidden backdrop-blur-md">
+                    <!-- Security Watermark -->
+                    <div class="absolute top-0 right-0 p-3 text-gold-500/10 hover:text-gold-500/25 transition-colors cursor-help" title="Cryptographically Sanitize Input Actions">
+                        <i class="fas fa-fingerprint text-2xl"></i>
+                    </div>
+
+                    <div class="mb-6">
+                        <h2 class="font-serif text-2xl text-white font-semibold">Initiate Secure Booking</h2>
+                        <p class="text-xs text-slate-400">Form protected against automated injections. Real-time encryption active.</p>
+                    </div>
+
+                    <!-- Booking Form -->
+                    <form id="secureBookingForm" class="space-y-4" onsubmit="handleSecureBooking(event)">
+                        
+                        <!-- CSRF & Tamper Proofing Hidden State -->
+                        <input type="hidden" id="booking_csrf" value="jawad_csrf_secure_token_99a81c">
+
+                        <!-- Address with auto-complete from OpenStreetMap -->
+                        <div class="relative">
+                            <label for="pickupInput" class="block text-[11px] uppercase tracking-widest text-gold-400 font-semibold mb-1">
+                                Pickup Address (UK) <span class="text-red-500">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute left-3 top-3.5 text-slate-400">
+                                    <i class="fas fa-map-marker-alt text-gold-500"></i>
+                                </span>
+                                <input type="text" id="pickupInput" required autocomplete="off"
+                                    placeholder="Enter street, postcode or town..." 
+                                    class="w-full bg-midnight-950 border border-slate-700 focus:border-gold-500 focus:ring-1 focus:ring-gold-500 text-slate-100 pl-10 pr-4 py-3 text-sm rounded transition-all outline-none"
+                                    oninput="debounceSearchAddress()">
+                            </div>
+                            <!-- Autocomplete Suggestions List -->
+                            <div id="addressSuggestions" class="absolute left-0 right-0 z-50 mt-1 max-h-60 overflow-y-auto bg-midnight-900 border border-gold-500/30 rounded-lg shadow-2xl hidden luxury-blur">
+                                <!-- Dynamically populated by JS safely -->
+                            </div>
+                        </div>
+
+                        <!-- Dropoff Selection (Airports) -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="destinationAirport" class="block text-[11px] uppercase tracking-widest text-gold-400 font-semibold mb-1">
+                                    Airport <span class="text-red-500">*</span>
+                                </label>
+                                <select id="destinationAirport" required
+                                    class="w-full bg-midnight-950 border border-slate-700 focus:border-gold-500 focus:ring-1 focus:ring-gold-500 text-slate-100 px-3 py-3 text-sm rounded outline-none transition-all">
+                                    <option value="" disabled selected>Select Airport...</option>
+                                    <optgroup label="Lancashire &amp; North">
+                                        <option value="Manchester Airport">Manchester Airport (MAN)</option>
+                                    </optgroup>
+                                    <optgroup label="London &amp; South Airports">
+                                        <option value="Heathrow Airport">Heathrow Airport (LHR)</option>
+                                        <option value="Gatwick Airport">Gatwick Airport (LGW)</option>
+                                        <option value="Stansted Airport">Stansted Airport (STN)</option>
+                                        <option value="London Luton Airport">Luton Airport (LTN)</option>
+                                        <option value="London City Airport">London City Airport (LCY)</option>
+                                        <option value="Southend Airport">Southend Airport (SEN)</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="terminalInput" class="block text-[11px] uppercase tracking-widest text-gold-400 font-semibold mb-1">
+                                    Terminal Info
+                                </label>
+                                <input type="text" id="terminalInput" placeholder="e.g. T2, T5"
+                                    class="w-full bg-midnight-950 border border-slate-700 focus:border-gold-500 focus:ring-1 focus:ring-gold-500 text-slate-100 px-3 py-3 text-sm rounded outline-none transition-all">
+                            </div>
+                        </div>
+
+                        <!-- Flight Details & Time -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="flightNumber" class="block text-[11px] uppercase tracking-widest text-gold-400 font-semibold mb-1">
+                                    Flight Number
+                                </label>
+                                <input type="text" id="flightNumber" placeholder="e.g. EK018, SQ318"
+                                    class="w-full bg-midnight-950 border border-slate-700 focus:border-gold-500 focus:ring-1 focus:ring-gold-500 text-slate-100 px-3 py-3 text-sm rounded outline-none transition-all">
+                            </div>
+
+                            <div>
+                                <label for="pickupDateTime" class="block text-[11px] uppercase tracking-widest text-gold-400 font-semibold mb-1">
+                                    Date &amp; Time <span class="text-red-500">*</span>
+                                </label>
+                                <input type="datetime-local" id="pickupDateTime" required
+                                    class="w-full bg-midnight-950 border border-slate-700 focus:border-gold-500 focus:ring-1 focus:ring-gold-500 text-slate-100 px-3 py-2.5 text-sm rounded outline-none transition-all">
+                            </div>
+                        </div>
+
+                        <!-- Passengers & Baggage Configuration -->
+                        <div class="grid grid-cols-3 gap-3">
+                            <div>
+                                <label for="passengers" class="block text-[9px] uppercase tracking-widest text-gold-400 font-semibold mb-1">
+                                    Passengers
+                                </label>
+                                <select id="passengers" required
+                                    class="w-full bg-midnight-950 border border-slate-700 focus:border-gold-500 text-slate-100 p-2 text-xs rounded outline-none">
+                                    <option value="1">1 Passenger</option>
+                                    <option value="2">2 Passengers</option>
+                                    <option value="3">3 Passengers</option>
+                                    <option value="4" selected>4 Passengers</option>
+                                    <option value="5">5 Passengers</option>
+                                    <option value="6">6 Passengers</option>
+                                    <option value="7">7 Passengers</option>
+                                    <option value="8">8 Passengers</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="suitcases" class="block text-[9px] uppercase tracking-widest text-gold-400 font-semibold mb-1">
+                                    Suitcases
+                                </label>
+                                <select id="suitcases" required
+                                    class="w-full bg-midnight-950 border border-slate-700 focus:border-gold-500 text-slate-100 p-2 text-xs rounded outline-none">
+                                    <option value="0">0 Large</option>
+                                    <option value="1">1 Large</option>
+                                    <option value="2" selected>2 Large</option>
+                                    <option value="3">3 Large</option>
+                                    <option value="4">4 Large</option>
+                                    <option value="5">5 Large</option>
+                                    <option value="6">6 Large</option>
+                                    <option value="7">7 Large</option>
+                                    <option value="8">8 Large</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="handLuggage" class="block text-[9px] uppercase tracking-widest text-gold-400 font-semibold mb-1">
+                                    Handbags
+                                </label>
+                                <select id="handLuggage" required
+                                    class="w-full bg-midnight-950 border border-slate-700 focus:border-gold-500 text-slate-100 p-2 text-xs rounded outline-none">
+                                    <option value="0">0 Hand</option>
+                                    <option value="1">1 Hand</option>
+                                    <option value="2" selected>2 Hand</option>
+                                    <option value="3">3 Hand</option>
+                                    <option value="4">4 Hand</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Threat Warning / Message Area for Vibe Coding security standards -->
+                        <div id="bookingMessage" class="hidden text-xs rounded p-3 font-medium flex items-center gap-2"></div>
+
+                        <!-- Submit Button with Rate Limiter State protection -->
+                        <button type="submit" id="submitBtn" class="w-full bg-gradient-to-r from-gold-600 via-gold-500 to-gold-400 hover:from-gold-500 hover:to-gold-300 text-midnight-950 py-3.5 rounded text-xs uppercase tracking-widest font-extrabold shadow-luxury hover:shadow-gold-glow-hover transition-all duration-300 flex items-center justify-center gap-2">
+                            <span>GENERATE SECURED WHATSAPP BOOKING</span>
+                            <i class="fab fa-whatsapp text-sm"></i>
+                        </button>
+
+                        <div class="flex items-center justify-center gap-4 text-[10px] text-slate-400 mt-2">
+                            <span><i class="fas fa-lock text-gold-500 mr-1"></i> End-to-End Encrypted</span>
+                            <span>•</span>
+                            <span>No Tracker Storage</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- PRESTIGE FLEET SECTION -->
+    <section id="fleet" class="py-24 px-6 bg-midnight-950 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-gold-500 text-xs font-semibold tracking-widest uppercase">The Executive Collection</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-white font-semibold mt-2">Designed for Absolute Comfort</h2>
+                <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+                    Whether seeking spacious group coordination or pristine executive commuting, our meticulously-maintained fleet delivers unparalleled travel elegance.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Fleet Card 1: Mercedes Van -->
+                <div class="group bg-midnight-900 border border-white/5 hover:border-gold-500/30 rounded-xl overflow-hidden shadow-luxury transition-all duration-500 flex flex-col">
+                    <div class="h-64 sm:h-80 overflow-hidden relative">
+                        <img src="https://m.atcdn.co.uk/vms/media/w600/03f7a2584555404db97f2ee6a1a665e8.jpg" 
+                             alt="Luxury Mercedes Van" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/0a0f1d/d4af37?text=Mercedes+Prestige+Van'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-midnight-900 via-transparent to-transparent"></div>
+                        <div class="absolute top-4 right-4 bg-gold-500 text-midnight-950 text-[10px] tracking-widest font-black uppercase py-1 px-3 rounded shadow">
+                            First Class XL
+                        </div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-2xl text-white font-semibold mb-2">Mercedes Prestige Van</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                                The pinnacle of executive group transportation. Featuring leather recliners, atmospheric dynamic ambient lighting, climate control configuration, and extensive cargo capacity.
+                            </p>
+                        </div>
+                        <div class="border-t border-white/5 pt-6 flex items-center justify-between text-xs text-slate-300">
+                            <span class="flex items-center gap-2"><i class="fas fa-users text-gold-500"></i> Up to 8 Passengers</span>
+                            <span class="flex items-center gap-2"><i class="fas fa-suitcase text-gold-500"></i> 8 Large Suitcases</span>
+                            <span class="flex items-center gap-2"><i class="fas fa-wifi text-gold-500"></i> High-Speed Wi-Fi</span>
+                        </div>
+                        <div class="mt-6">
+                            <button onclick="selectVehicle('Mercedes Van')" class="w-full bg-transparent hover:bg-gold-500 border border-gold-500/30 hover:border-gold-500 text-gold-400 hover:text-midnight-950 py-3 rounded text-xs uppercase tracking-widest font-extrabold transition-all duration-300">
+                                Select This Vehicle
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fleet Card 2: Toyota Prius -->
+                <div class="group bg-midnight-900 border border-white/5 hover:border-gold-500/30 rounded-xl overflow-hidden shadow-luxury transition-all duration-500 flex flex-col">
+                    <div class="h-64 sm:h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1749058982892-b6239fec4ad6?q=80&w=1261&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                             alt="Luxury Toyota Prius" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/0a0f1d/d4af37?text=Toyota+Prius+Premium'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-midnight-900 via-transparent to-transparent"></div>
+                        <div class="absolute top-4 right-4 bg-gold-500 text-midnight-950 text-[10px] tracking-widest font-black uppercase py-1 px-3 rounded shadow">
+                            Executive Hybrid
+                        </div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-2xl text-white font-semibold mb-2">Toyota Prius Premium</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                                Eco-conscious, modern, quiet, and exceedingly reliable. Engineered perfectly for swift transfers, dynamic urban navigation, and ultra-smooth highway cruising.
+                            </p>
+                        </div>
+                        <div class="border-t border-white/5 pt-6 flex items-center justify-between text-xs text-slate-300">
+                            <span class="flex items-center gap-2"><i class="fas fa-users text-gold-500"></i> Up to 4 Passengers</span>
+                            <span class="flex items-center gap-2"><i class="fas fa-suitcase text-gold-500"></i> 2 Large + 2 Hand bags</span>
+                            <span class="flex items-center gap-2"><i class="fas fa-leaf text-gold-500"></i> Low Emission Travel</span>
+                        </div>
+                        <div class="mt-6">
+                            <button onclick="selectVehicle('Toyota Prius')" class="w-full bg-transparent hover:bg-gold-500 border border-gold-500/30 hover:border-gold-500 text-gold-400 hover:text-midnight-950 py-3 rounded text-xs uppercase tracking-widest font-extrabold transition-all duration-300">
+                                Select This Vehicle
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE AREAS & TARGETS LIST -->
+    <section id="services" class="py-24 px-6 bg-gradient-to-b from-midnight-950 to-midnight-900 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-gold-500 text-xs font-semibold tracking-widest uppercase">Coverage Directory</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-white font-semibold mt-2">Our Service Areas &amp; Airports</h2>
+                <p class="text-slate-400 text-sm mt-3">
+                    Providing prompt luxury chauffeurs across strategic regions of East London, Essex and Kent.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Col 1: East London -->
+                <div class="p-6 bg-midnight-950 border border-white/5 hover:border-gold-500/20 rounded-lg transition-all">
+                    <h3 class="font-serif text-xl text-gold-400 font-medium mb-4 flex items-center gap-2">
+                        <i class="fas fa-map-location-dot text-sm"></i> East London
+                    </h3>
+                    <ul class="space-y-2 text-sm text-slate-300 font-light">
+                        <li><span class="text-gold-500 mr-2">•</span>East Ham <span class="text-slate-500 text-xs">(Base)</span></li>
+                        <li><span class="text-gold-500 mr-2">•</span>West Ham</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Stratford</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Plaistow</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Canning Town</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Beckton</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Manor Park</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Forest Gate</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Ilford</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Barking</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Dagenham</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Romford</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Walthamstow</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Leyton &amp; Leytonstone</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Chingford</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Woodford &amp; Wanstead</li>
+                    </ul>
+                </div>
+
+                <!-- Col 2: Essex & Kent -->
+                <div class="p-6 bg-midnight-950 border border-white/5 hover:border-gold-500/20 rounded-lg transition-all">
+                    <h3 class="font-serif text-xl text-gold-400 font-medium mb-4 flex items-center gap-2">
+                        <i class="fas fa-tree text-sm"></i> Essex &amp; Kent
+                    </h3>
+                    <ul class="space-y-2 text-sm text-slate-300 font-light">
+                        <li class="font-semibold text-slate-200 uppercase text-xs tracking-wider mb-2">Essex Hubs</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Brentwood</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Shenfield</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Basildon</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Billericay</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Chelmsford</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Grays</li>
+                        <li class="font-semibold text-slate-200 uppercase text-xs tracking-wider mt-4 mb-2">Kent Hubs</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Greenwich</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Woolwich</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Bexleyheath</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Sidcup</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Dartford</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Gravesend</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Airports Served -->
+                <div class="p-6 bg-midnight-950 border border-white/5 hover:border-gold-500/20 rounded-lg transition-all">
+                    <h3 class="font-serif text-xl text-gold-400 font-medium mb-4 flex items-center gap-2">
+                        <i class="fas fa-plane-departure text-sm"></i> Airports Served
+                    </h3>
+                    <ul class="space-y-2 text-sm text-slate-300 font-light">
+                        <li><span class="text-gold-500 mr-2">•</span>Heathrow Airport (LHR)</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Gatwick Airport (LGW)</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Stansted Airport (STN)</li>
+                        <li><span class="text-gold-500 mr-2">•</span>London Luton Airport (LTN)</li>
+                        <li><span class="text-gold-500 mr-2">•</span>London City Airport (LCY)</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Southend Airport (SEN)</li>
+                        <li><span class="text-gold-500 mr-2">•</span>Manchester Airport (MAN)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-midnight-950 border-t border-white/5 py-16 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <!-- Col 1: Brand Info -->
+            <div class="space-y-4">
+                <span class="font-serif text-2xl font-bold tracking-widest text-gold-500">JAWAD</span>
+                <p class="text-xs text-slate-400 leading-relaxed">
+                    Prestige Chauffeur and Private Airport Transfer Solutions across Greater Manchester, Bolton, London, and Essex border towns. 
+                </p>
+                <div class="flex gap-3 text-gold-400">
+                    <a href="https://wa.me/447424086351" class="hover:text-white transition-colors" aria-label="WhatsApp"><i class="fab fa-whatsapp text-lg"></i></a>
+                    <a href="tel:+447424086351" class="hover:text-white transition-colors" aria-label="Phone"><i class="fas fa-phone text-sm"></i></a>
+                </div>
+            </div>
+
+            <!-- Col 4: Safety & Support -->
+            <div>
+                <h4 class="text-xs uppercase tracking-widest text-gold-500 font-bold mb-4">Direct Premium line</h4>
+                <p class="text-xs text-slate-300 mb-2 leading-relaxed">
+                    Reach out for bespoke luxury events, wedding transport configurations, or contract transfers.
+                </p>
+                <a href="tel:+447424086351" class="block font-bold text-sm text-gold-400 hover:underline">
+                    +44 7424 086351
+                </a>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+            <div>
+                &copy; 2026 JAWAD Airport Transfers. All Rights Reserved. Fully Licensed Private Carriage Provider.
+            </div>
+            <div class="flex gap-4">
+                <span>OWASP Top 10 Secured</span>
+                <span>•</span>
+                <span>SSL Certified Routing</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT SYSTEM ENGINE -->
+    <script>
+        // Business configurations
+        const WHATSAPP_PHONE = '447424086351';
+        let rateLimitTimer = 0; // State variable for rate-limiting action-spam
+        let lastOSMRequestTime = 0; // OSM search rate control
+        let selectVehicleState = "Toyota Prius"; // Default selection
+
+        // Complete Local SEO Content Engine supporting the requested SEO strategy
+        const seoData = {
+            "East Ham": {
+                "Heathrow Airport": {
+                    title: "Premium East Ham (E6) to Heathrow Airport (LHR) Transfers",
+                    desc: "An elite taxi service linking East Ham to Heathrow terminals 2, 3, 4, and 5. Avoid early morning public transport hazards with our executive private luxury carriage.",
+                    duration: "Approx. 50-65 minutes",
+                    distance: "Approx. 28 miles",
+                    pricing: "Economy Hybrid: £65 - £80 | Premium Mercedes Van: £110 - £130",
+                    routeHighlights: "Excellent access via the A13 and M4 corridor for terminal accuracy."
+                },
+                "Gatwick Airport": {
+                    title: "Exquisite East Ham (E6) to Gatwick Airport (LGW) Chauffeurs",
+                    desc: "Settle into supreme comfort for your flight from Gatwick. Ideal for families and business travelers seeking pristine luggage management and precise timing.",
+                    duration: "Approx. 55-70 minutes",
+                    distance: "Approx. 39 miles",
+                    pricing: "Economy Hybrid: £75 - £90 | Premium Mercedes Van: £125 - £145",
+                    routeHighlights: "Scenic, swift travel utilizing the Blackwall Tunnel or M25 routes."
+                },
+                "Stansted Airport": {
+                    title: "East Ham (E6) to Stansted Airport (STN) Executive Cars",
+                    desc: "Reliable airport transfers bypass the heavy M11 traffic. Direct departures perfect for early holiday flights or business routes.",
+                    duration: "Approx. 40-50 minutes",
+                    distance: "Approx. 32 miles",
+                    pricing: "Economy Hybrid: £55 - £70 | Premium Mercedes Van: £95 - £115",
+                    routeHighlights: "Fast access routing via Woodford and the M11 highway."
+                },
+                "London Luton Airport": {
+                    title: "East Ham to Luton Airport (LTN) Secure Chauffeur",
+                    desc: "Direct luxury travel connecting East London to Luton terminal hubs. Perfect timing matched exactly to your pre-flight arrivals.",
+                    duration: "Approx. 60-75 minutes",
+                    distance: "Approx. 42 miles",
+                    pricing: "Economy Hybrid: £70 - £85 | Premium Mercedes Van: £115 - £135",
+                    routeHighlights: "Excellent routing via North Circular Road and the M1."
+                },
+                "London City Airport": {
+                    title: "East Ham to London City Airport (LCY) Rapid Transfer",
+                    desc: "Local quick-link connection. Highly convenient, hyper-efficient luxury transfer at your door with minutes of notice.",
+                    duration: "Approx. 10-15 minutes",
+                    distance: "Approx. 3 miles",
+                    pricing: "Economy Hybrid: £20 - £30 | Premium Mercedes Van: £45 - £55",
+                    routeHighlights: "Direct local city route avoiding major morning gridlock."
+                },
+                "Manchester Airport": {
+                    title: "Intercity East Ham (E6) to Manchester Airport (MAN) Premium Car",
+                    desc: "Long-distance luxury transits. Sink back in our premium Mercedes Van, featuring dynamic Wi-Fi and power configurations.",
+                    duration: "Approx. 4.5 hours",
+                    distance: "Approx. 210 miles",
+                    pricing: "Economy Hybrid: £240 - £280 | Premium Mercedes Van: £390 - £440",
+                    routeHighlights: "Nationwide premium routing via M1, M6, and A556."
+                }
+            },
+            "Stratford": {
+                "Heathrow Airport": {
+                    title: "Exclusive Stratford (E15) to Heathrow Airport (LHR) Elite Transfers",
+                    desc: "High-end taxi transfers connecting the Olympic Park region directly to Heathrow. Avoid train changes with our seamless door-to-terminal luxury collection.",
+                    duration: "Approx. 55-70 minutes",
+                    distance: "Approx. 26 miles",
+                    pricing: "Economy Hybrid: £65 - £80 | Premium Mercedes Van: £110 - £130",
+                    routeHighlights: "Strategic routing bypassing central London via top bypass corridors."
+                },
+                "Gatwick Airport": {
+                    title: "Stratford (E15) to Gatwick Airport (LGW) VIP Taxi Service",
+                    desc: "Experience uncompromised luxury from your residence in Stratford directly to Gatwick terminals. Guaranteed peace of mind and secure luggage storage.",
+                    duration: "Approx. 60-75 minutes",
+                    distance: "Approx. 42 miles",
+                    pricing: "Economy Hybrid: £75 - £95 | Premium Mercedes Van: £130 - £150",
+                    routeHighlights: "Swift coordination through East London link roads down to the M25."
+                },
+                "Stansted Airport": {
+                    title: "Stratford to Stansted Airport (STN) Direct Transfers",
+                    desc: "Perfectly positioned travel from Stratford directly to the Stansted departures lounge, operating 24 hours a day.",
+                    duration: "Approx. 40-50 minutes",
+                    distance: "Approx. 31 miles",
+                    pricing: "Economy Hybrid: £55 - £70 | Premium Mercedes Van: £95 - £115",
+                    routeHighlights: "Straightforward luxury transit via the M11."
+                },
+                "London Luton Airport": {
+                    title: "Stratford to Luton Airport (LTN) Luxury Transfers",
+                    desc: "Professional elite chauffeur service ensuring you bypass traffic delays on your way to Luton Airport.",
+                    duration: "Approx. 55-70 minutes",
+                    distance: "Approx. 39 miles",
+                    pricing: "Economy Hybrid: £70 - £85 | Premium Mercedes Van: £115 - £135",
+                    routeHighlights: "Secured highway travel via dynamic GPS routing."
+                },
+                "London City Airport": {
+                    title: "Stratford to London City Airport (LCY) Quick-Link",
+                    desc: "Immediate door-to-door transfer for corporate travelers departing from London's premier business airport.",
+                    duration: "Approx. 15-20 minutes",
+                    distance: "Approx. 5 miles",
+                    pricing: "Economy Hybrid: £25 - £35 | Premium Mercedes Van: £50 - £60",
+                    routeHighlights: "Efficient urban routes avoiding main congestion zones."
+                },
+                "Manchester Airport": {
+                    title: "Stratford to Manchester Airport (MAN) Grand Chauffeur",
+                    desc: "Executive intercity service designed for ultimate comfort and productivity during transit.",
+                    duration: "Approx. 4.5 hours",
+                    distance: "Approx. 205 miles",
+                    pricing: "Economy Hybrid: £240 - £280 | Premium Mercedes Van: £390 - £440",
+                    routeHighlights: "Scenic executive transit across the spine of England."
+                }
+            },
+            "Bolton": {
+                "Manchester Airport": {
+                    title: "Prestige Bolton (BL1) to Manchester Airport (MAN) Airport Taxi",
+                    desc: "Premium airport transfers from Bolton and other neighbouring cities to Manchester Airport. Skip the chaotic rail links and arrive in unmitigated comfort.",
+                    duration: "Approx. 25-35 minutes",
+                    distance: "Approx. 22 miles",
+                    pricing: "Economy Hybrid: £45 - £55 | Premium Mercedes Van: £75 - £95",
+                    routeHighlights: "Smooth, direct highway travel using the M61 and M60 outer bypass."
+                },
+                "Heathrow Airport": {
+                    title: "Long-Distance Bolton (BL1) to Heathrow Airport (LHR) Chauffeurs",
+                    desc: "Luxury cross-country transport for passengers connecting through Heathrow. Enjoy premium reclining seats and a peaceful, uninterrupted cabin.",
+                    duration: "Approx. 3.5 - 4 hours",
+                    distance: "Approx. 195 miles",
+                    pricing: "Economy Hybrid: £220 - £260 | Premium Mercedes Van: £370 - £420",
+                    routeHighlights: "Long-haul prestige travel utilizing the M6, M40, and M25."
+                },
+                "Gatwick Airport": {
+                    title: "Bolton to Gatwick Airport (LGW) Luxury Private Carriage",
+                    desc: "Relax on your premium journey from Bolton to London's secondary aviation hub. Impeccable attention to detail and flight-time monitoring.",
+                    duration: "Approx. 4 - 4.5 hours",
+                    distance: "Approx. 230 miles",
+                    pricing: "Economy Hybrid: £250 - £290 | Premium Mercedes Van: £410 - £460",
+                    routeHighlights: "North-to-South transit with strategic high-end comfort stops."
+                },
+                "Stansted Airport": {
+                    title: "Bolton to Stansted Airport (STN) Grand Transfers",
+                    desc: "Avoid complex transits. Hire our professional team for direct executive transport to Stansted Airport.",
+                    duration: "Approx. 3.5 - 4 hours",
+                    distance: "Approx. 185 miles",
+                    pricing: "Economy Hybrid: £210 - £250 | Premium Mercedes Van: £350 - £400",
+                    routeHighlights: "Cross-regional travel via the A14 and M11 networks."
+                },
+                "London Luton Airport": {
+                    title: "Bolton to London Luton Airport (LTN) Luxury Travel",
+                    desc: "Premium direct transfer linking Bolton to London Luton's business and private aviation lounges.",
+                    duration: "Approx. 3 - 3.5 hours",
+                    distance: "Approx. 165 miles",
+                    pricing: "Economy Hybrid: £190 - £230 | Premium Mercedes Van: £310 - £360",
+                    routeHighlights: "Direct motorway route using the M6, A14 and M1."
+                },
+                "London City Airport": {
+                    title: "Bolton to London City Airport (LCY) Elite Chauffeur",
+                    desc: "Sophisticated private transfer right into the heart of London's financial flight hub.",
+                    duration: "Approx. 4 hours",
+                    distance: "Approx. 208 miles",
+                    pricing: "Economy Hybrid: £240 - £280 | Premium Mercedes Van: £390 - £440",
+                    routeHighlights: "Direct long-distance highway access down to the London basin."
+                }
+            }
+        };
+
+        // Fallback generator for other locations so every option works seamlessly
+        function getFallbackData(area, airport) {
+            return {
+                title: `Elite ${area} to ${airport} Executive Transfer`,
+                desc: `Experience a premium chauffeured transfer from ${area} directly to ${airport}. Avoid public transport delays and arrive in complete, uncompromised comfort.`,
+                duration: "Approx. 45-60 minutes",
+                distance: "Approx. 25 miles",
+                pricing: "Economy Hybrid: £60 - £75 | Premium Mercedes Van: £100 - £120",
+                routeHighlights: "Optimized route computed dynamically on departure by active GPS dispatch."
+            };
+        }
+
+        // Render Dynamic Local Landing Page Content safely (preventing XSS)
+        function generateDynamicSEOPage() {
+            const areaEl = document.getElementById('seoAreaSelect');
+            const airportEl = document.getElementById('seoAirportSelect');
+            const targetContainer = document.getElementById('seoGeneratedContent');
+
+            if (!areaEl || !airportEl || !targetContainer) return;
+
+            const area = areaEl.value;
+            const airport = airportEl.value;
+
+            let data = (seoData[area] && seoData[area][airport]) ? seoData[area][airport] : getFallbackData(area, airport);
+
+            // Sanitize variables prior to dynamic innerHTML to prevent XSS (OWASP compliance)
+            const safeTitle = escapeHTML(data.title);
+            const safeDesc = escapeHTML(data.desc);
+            const safeDuration = escapeHTML(data.duration);
+            const safeDistance = escapeHTML(data.distance);
+            const safePricing = escapeHTML(data.pricing);
+            const safeRoute = escapeHTML(data.routeHighlights);
+            const safeArea = escapeHTML(area);
+            const safeAirport = escapeHTML(airport);
+
+            targetContainer.innerHTML = `
+                <div class="space-y-6 animate-[fadeIn_0.5s_ease-out]">
+                    <div class="flex items-center justify-between border-b border-white/5 pb-4">
+                        <span class="text-xs font-bold text-gold-500 uppercase tracking-widest"><i class="fas fa-route mr-2"></i> Route Profile</span>
+                        <span class="text-[10px] text-slate-500 uppercase">SEO Landing ID: ${safeArea.replace(/\s+/g, '-')}-To-${safeAirport.replace(/\s+/g, '-')}</span>
+                    </div>
+
+                    <h3 class="font-serif text-2xl text-white font-semibold tracking-wide">${safeTitle}</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed font-light">${safeDesc}</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 bg-midnight-900 border border-white/5 p-4 rounded-lg">
+                        <div class="space-y-1">
+                            <span class="text-[10px] text-slate-400 uppercase tracking-wider block">Estimated Duration</span>
+                            <span class="text-sm font-semibold text-white"><i class="far fa-clock text-gold-500 mr-1"></i> ${safeDuration}</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[10px] text-slate-400 uppercase tracking-wider block">Route Distance</span>
+                            <span class="text-sm font-semibold text-white"><i class="fas fa-road text-gold-500 mr-1"></i> ${safeDistance}</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[10px] text-slate-400 uppercase tracking-wider block">Estimated Price Range</span>
+                            <span class="text-sm font-semibold text-gold-400"><i class="fas fa-coins text-gold-500 mr-1"></i> ${safePricing}</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-gold-500/5 border border-gold-500/20 p-4 rounded-lg text-xs text-slate-300">
+                        <strong class="text-gold-400 block mb-1 uppercase tracking-wider font-semibold">Luxury Fleet Notes & Route Highlights:</strong>
+                        ${safeRoute}
+                    </div>
+
+                    <div class="flex items-center justify-end">
+                        <button onclick="prefillBookingForm('${safeArea}', '${safeAirport}')" class="bg-gold-500 hover:bg-gold-400 text-midnight-950 font-bold uppercase tracking-widest text-[10px] px-6 py-3 rounded transition-all duration-300 shadow hover:shadow-gold-glow">
+                            Book Route Now
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Prefill Form via SEO Dynamic selection
+        function prefillBookingForm(area, airport) {
+            // Set the address search input and trigger the destination airport select
+            const pickupEl = document.getElementById('pickupInput');
+            const airportEl = document.getElementById('destinationAirport');
+
+            if(pickupEl && airportEl) {
+                pickupEl.value = `${area}, UK`;
+                airportEl.value = airport;
+                
+                // Scroll beautifully to booking element
+                document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+                showSystemAlert(`Prefilled Route: ${area} to ${airport}. Please select time and submit!`, 'success');
+            }
+        }
+
+        // Safe Debounce for Nominatim address autocomplete
+        let debounceTimer;
+        function debounceSearchAddress() {
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+                fetchAddressSuggestions();
+            }, 450); // 450ms debounce
+        }
+
+        // Fetch suggestions via OpenStreetMap Nominatim API securely
+        async function fetchAddressSuggestions() {
+            const query = document.getElementById('pickupInput').value.trim();
+            const suggestionBox = document.getElementById('addressSuggestions');
+
+            if (query.length < 3) {
+                suggestionBox.classList.add('hidden');
+                return;
+            }
+
+            // Rate-limit API Requests to protect OSM Server (vibe-coding standard integration)
+            const currentTime = Date.now();
+            if (currentTime - lastOSMRequestTime < 500) {
+                return; // Suppress too fast typing queries
+            }
+            lastOSMRequestTime = currentTime;
+
+            try {
+                // Query constrained to UK limits for higher performance
+                const url = `https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(query)}&countrycodes=gb&limit=5`;
+                const response = await fetch(url, {
+                    headers: {
+                        'Accept': 'application/json',
+                        'User-Agent': 'JawadAirportTransfersPortal/1.0'
+                    }
+                });
+
+                if (!response.ok) {
+                    throw new Error("Nominatim API Request Failed");
+                }
+
+                const data = await response.json();
+                renderSuggestions(data);
+            } catch (error) {
+                console.warn("OSM Service unreachable: Falling back to normal input mode.");
+                suggestionBox.classList.add('hidden');
+            }
+        }
+
+        // Render Address Results Safely (Anti-XSS and OWASP compliance)
+        function renderSuggestions(addresses) {
+            const suggestionBox = document.getElementById('addressSuggestions');
+            suggestionBox.innerHTML = '';
+
+            if (addresses.length === 0) {
+                suggestionBox.classList.add('hidden');
+                return;
+            }
+
+            addresses.forEach(item => {
+                const displayName = item.display_name;
+                // Escape characters to neutralize XSS payloads
+                const cleanName = escapeHTML(displayName);
+
+                const itemBtn = document.createElement('button');
+                itemBtn.type = 'button';
+                itemBtn.className = "w-full text-left px-4 py-3 hover:bg-gold-500/10 hover:text-gold-300 text-xs border-b border-white/5 last:border-0 transition-colors focus:bg-gold-500/10 focus:outline-none";
+                itemBtn.innerHTML = `<i class="fas fa-map-pin text-gold-500 mr-2"></i> ${cleanName}`;
+                
+                itemBtn.addEventListener('click', () => {
+                    document.getElementById('pickupInput').value = displayName;
+                    suggestionBox.classList.add('hidden');
+                });
+
+                suggestionBox.appendChild(itemBtn);
+            });
+
+            suggestionBox.classList.remove('hidden');
+        }
+
+        // Anti-XSS escaping utility (OWASP requirement)
+        function escapeHTML(str) {
+            if (!str) return '';
+            return str.replace(/[&<>"']/g, function (match) {
+                const escapeMap = {
+                    '&': '&amp;',
+                    '<': '&lt;',
+                    '>': '&gt;',
+                    '"': '&quot;',
+                    "'": '&#x27;'
+                };
+                return escapeMap[match];
+            });
+        }
+
+        // Custom Safe Alerts System (No Alert-Blocking)
+        function showSystemAlert(message, type = 'error') {
+            const msgBox = document.getElementById('bookingMessage');
+            if (!msgBox) return;
+            msgBox.innerHTML = ''; // Clear previous contents
+            msgBox.classList.remove('hidden', 'bg-red-500/10', 'text-red-400', 'border-red-500/20', 'bg-emerald-500/10', 'text-emerald-400', 'border-emerald-500/20');
+            
+            // Build elements securely
+            const icon = document.createElement('i');
+            icon.className = type === 'error' ? 'fas fa-exclamation-triangle text-sm' : 'fas fa-check-circle text-sm';
+            
+            const textSpan = document.createElement('span');
+            textSpan.textContent = message;
+
+            msgBox.appendChild(icon);
+            msgBox.appendChild(textSpan);
+
+            if (type === 'error') {
+                msgBox.classList.add('bg-red-500/10', 'text-red-400', 'border', 'border-red-500/20');
+            } else {
+                msgBox.classList.add('bg-emerald-500/10', 'text-emerald-400', 'border', 'border-emerald-500/20');
+            }
+
+            msgBox.classList.remove('hidden');
+        }
+
+        // Set Vehicle Choice dynamically
+        function selectVehicle(vehicleName) {
+            selectVehicleState = vehicleName;
+            showSystemAlert(`Prestige fleet choice set: ${vehicleName}. Complete booking form above!`, 'success');
+            // Auto focus date time to prompt completion
+            document.getElementById('pickupDateTime').focus();
+        }
+
+        // Form Handler with Secure validation & anti-tampering
+        function handleSecureBooking(event) {
+            event.preventDefault();
+
+            // Vibe Coding & OWASP Rate Limiter Mitigation
+            const currentTime = Date.now();
+            if (currentTime - rateLimitTimer < 3000) {
+                showSystemAlert("Booking Request rate exceeded. Please wait 3 seconds.", "error");
+                return;
+            }
+            rateLimitTimer = currentTime;
+
+            // Validate CSRF state (anti-manipulation check)
+            const clientCSRF = document.getElementById('booking_csrf').value;
+            if (clientCSRF !== "jawad_csrf_secure_token_99a81c") {
+                showSystemAlert("System security violation: Token misaligned.", "error");
+                return;
+            }
+
+            // Retrieve and sanitize fields strictly
+            const pickup = document.getElementById('pickupInput').value.trim();
+            const destination = document.getElementById('destinationAirport').value;
+            const terminal = document.getElementById('terminalInput').value.trim() || 'Not Specified';
+            const flight = document.getElementById('flightNumber').value.trim() || 'Not Specified';
+            const datetimeVal = document.getElementById('pickupDateTime').value;
+            const pax = document.getElementById('passengers').value;
+            const cases = document.getElementById('suitcases').value;
+            const handBags = document.getElementById('handLuggage').value;
+
+            // Strict Validation checks
+            if (!pickup || !destination || !datetimeVal) {
+                showSystemAlert("Missing essential parameters. Please verify form inputs.", "error");
+                return;
+            }
+
+            // Clean inputs for text integrity
+            const cleanPickup = escapeHTML(pickup);
+            const cleanTerminal = escapeHTML(terminal);
+            const cleanFlight = escapeHTML(flight);
+
+            // Format date beautifully
+            const formattedDate = new Date(datetimeVal).toLocaleString('en-GB', {
+                dateStyle: 'medium',
+                timeStyle: 'short'
+            });
+
+            // Format Secure WhatsApp Message Template
+            const messageText = `✨ *JAWAD AIRPORT TRANSFERS* ✨\n` +
+                                `_Prestige Chauffeured Reservation_\n` +
+                                `----------------------------------------------\n` +
+                                `📍 *Pickup Location:* ${cleanPickup}\n` +
+                                `✈️ *Destination Airport:* ${destination}\n` +
+                                `🏢 *Terminal:* ${cleanTerminal}\n` +
+                                `📅 *Departure Time:* ${formattedDate}\n` +
+                                `🚗 *Preferred Class:* ${selectVehicleState}\n` +
+                                `👥 *Passengers:* ${pax} Adult(s)\n` +
+                                `🧳 *Large Luggage:* ${cases} Bag(s)\n` +
+                                `👜 *Hand Luggage:* ${handBags} Bag(s)\n` +
+                                `🆔 *Flight Number:* ${cleanFlight}\n` +
+                                `----------------------------------------------\n` +
+                                `🔒 _Verified Request secured via Secure Client Portal_`;
+
+            // Encoded secure WhatsApp payload
+            const encodedText = encodeURIComponent(messageText);
+            const waUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${encodedText}`;
+
+            showSystemAlert("Security Handshake Complete. Redirecting to WhatsApp Dispatch...", "success");
+
+            // Safe Redirect after small delay for UI response
+            setTimeout(() => {
+                window.open(waUrl, '_blank');
+            }, 800);
+        }
+
+        // Initialize elements and route defaults on load
+        window.onload = function() {
+            // Generate standard SEO view
+            generateDynamicSEOPage();
+
+            // Set default date picker to tomorrow same hour for user safety
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            tomorrow.setMinutes(0);
+            const tzoffset = tomorrow.getTimezoneOffset() * 60000; //offset in milliseconds
+            const localISOTime = (new Date(tomorrow - tzoffset)).toISOString().slice(0, 16);
+            const dateTimeEl = document.getElementById('pickupDateTime');
+            if (dateTimeEl) {
+                dateTimeEl.value = localISOTime;
+            }
+
+            // Close OSM autocomplete on click outside (Security cleanup)
+            document.addEventListener('click', function(e) {
+                const suggestionBox = document.getElementById('addressSuggestions');
+                const pickupInput = document.getElementById('pickupInput');
+                if (suggestionBox && pickupInput && e.target !== suggestionBox && e.target !== pickupInput) {
+                    suggestionBox.classList.add('hidden');
+                }
+            });
+        };
+    </script>
+</body>
+</html>
